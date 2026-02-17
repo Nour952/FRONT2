@@ -1,0 +1,211 @@
+
+
+
+
+:root {
+    --main-purple: #6a0dad;
+    --dark-purple: #4b0082;
+    --light-bg: #f8f9fa;
+}
+
+* { box-sizing: border-box;
+     margin: 0; 
+     padding: 0;
+     }
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--light-bg);
+    padding-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* الهيدر */
+.main-header {
+    position: fixed;
+     top: 0; 
+     width: 100%;
+      background: #fff;
+    padding: 15px 10%; 
+    display: flex; 
+    justify-content: space-between;
+    align-items: center; 
+    box-shadow: 0 2px 10px rgba(106, 13, 173, 0.1); 
+    z-index: 1000;
+}
+
+.nav-logo { width: 60px;
+     height: 60px; 
+     object-fit: contain;
+     }
+
+nav ul { 
+    list-style: none; 
+    display: flex; }
+
+nav ul li a { text-decoration: none; 
+    
+    color: #333; 
+    margin-right: 20px;
+     font-weight: bold;
+     }
+
+/* التعريف */
+.hero-section {
+     padding: 60px 20px;
+     text-align: center;
+     }
+.hero-section h1 {
+     font-size: 2.8rem;
+      color: var(--dark-purple);
+       margin-bottom: 20px;
+     }
+
+.main-btn {
+    background-color: var(--main-purple);
+    color: white; 
+    border: none;
+     padding: 15px 40px;
+     margin-top: 30px;
+    border-radius: 35px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: inline-flex; 
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+      
+}
+.main-btn:hover{
+    background-color: #6a5acd;
+    transform: scale(1.05);
+    box-shadow: 0px 8px 15p rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+/* قسم الجامعات (حجم صور موحد) */
+.uni-section { width: 100%;
+     max-width: 1000px; 
+     padding: 50px 20px; }
+
+.uni-grid { display: grid;
+     grid-template-columns: 1fr 1fr; 
+     gap: 30px; }
+
+.uni-card {
+    transition: all 0.4s ease ;
+    cursor: pointer;
+     border: 1px solid #eee;
+}
+.uni-card:hover{
+    transform: translateY(-15px);
+    box-shadow: 0 15px 30px rgba(106, 13, 173, 0.2);
+    border-color: var(--main-purple);
+}
+
+.uni-card:hover img {
+    transform: scale(1.1);
+    transition:  0.4s ease;
+}
+.uni-card:hover .uni-link{
+    background-color: var(--main-purple);
+    color: #fff;
+}
+.uni-card img {
+    width: 200px; /* حجم موحد */
+    height: 200px; /* حجم موحد */
+    object-fit: contain; /* منع التمدد */
+    margin-bottom: 15px;
+    margin-right: 20px;
+}
+.uni-card h3{
+    margin-right: 30px;
+    font-size: 30px;
+}
+.uni-card a{
+    font-size: 30px;
+    margin-right: 30px;
+    margin-bottom: 15px;
+}
+/* كارت الاختبار (نازل تحت) */
+.card {
+    background: white;
+     padding: 40px 30px;
+     max-width: 500px;
+     border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 450px;
+     margin: 50px auto; /* مسافة من الأعلى */
+    text-align: center;
+     border-top: 8px solid var(--main-purple);
+}
+.card h2{
+    font-size: 20px;
+    margin: auto;
+}
+ h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    text-align: center;
+    margin-right: 0;
+}
+
+.section-title {
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+}
+.section-title:hover{
+    color: var(--main-purple);
+    transform: scale(1.05);
+}
+.action-btn {
+    background: var(--main-purple); 
+    color: white;
+     border: none;
+    width: 100%; 
+    padding: 15px; 
+    border-radius: 10px;
+     cursor: pointer;
+}
+
+select{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+.result-box {
+     display: none; 
+    margin-top: 25px;
+     
+     padding: 20px; 
+    background: #f3e5f5;
+     color: var(--dark-purple); 
+    border-radius: 10px; }
+
+@media (max-width: 768px) {
+   h1{ font-size:  24px ;}
+   .section-title{
+    font-size: 20px;
+    margin-right: 0;
+    text-align: center;
+   }
+     .uni-grid {
+        display: grid;
+         grid-template-columns: 1fr;
+         gap: 20px;
+     }
+    .card { width: 95%; }
+    .uni-card img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px 10px 0 0;
+    }
+    .uni-section{
+        padding: 20px 15px;
+    }
+}

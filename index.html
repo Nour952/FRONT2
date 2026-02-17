@@ -1,0 +1,81 @@
+
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مستقبلي الجامعي 2026</title>
+    <!-- رابط مكتبة الأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo-area">
+            <img src="img/student-education-graduate-university-icon-university-icon-png--m2i8G6i8d3N4G6m2.jpg" alt="Logo" class="nav-logo">
+            <span>دليلك الجامعي</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="location.reload()">الرئيسية</a></li>
+                <li><a href="#universities-section">الجامعات</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="intro-page" class="hero-section">
+        <h1>مستقبلك يبدأ من هنا</h1>
+        <p>اكتشف تخصصك الجامعي الأنسب بناءً على مهاراتك واهتماماتك الشخصية.</p>
+        <button class="main-btn" onclick="showQuiz()">
+            <span>ابدأ الاختبار الآن</span>
+            <i class="fas fa-rocket"></i>
+        </button>
+    </section>
+
+    <section id="universities-section" class="uni-section">
+        <h2 class="section-title">جامعات مصرية مميزة</h2>
+        <div class="uni-grid">
+            <div class="uni-card">
+                <img src="img/images.jfif" alt="جامعة القاهرة">
+                <h3>جامعة القاهرة</h3>
+                <a href="https://cu.edu.eg" target="_blank" class="uni-link">زيارة الموقع</a>
+            </div>
+            <div class="uni-card">
+                <img src="img/Principal_building_(El_Qupa)_of_cairo_university.jpg" alt="أكاديمية الشروق">
+                <h3>أكاديمية الشروق</h3>
+                <a href="https://www.shrouk.edu.eg" target="_blank" class="uni-link">زيارة الموقع</a>
+            </div>
+            <div class="uni-card">
+                <img src="img/e06a534b627c87e42e2ac648c73a524a.jpg" alt="جامعة عين شمس">
+                <h3>جامعة عين شمس</h3>
+                <a href="https://www.asu.edu.eg" target="_blank" class="uni-link">زيارة الموقع</a>
+            </div>
+            <div class="uni-card">
+                <img src="img/mans.jfif" alt="جامعة المنصورة">
+                <h3>جامعة المنصورة</h3>
+                <a href="https://www.mans.edu.eg" target="_blank" class="uni-link">زيارة الموقع</a>
+            </div>
+        </div>
+    </section>
+
+    <div id="quiz-card" class="card" style="display: none;">
+        <h2><i class="fas fa-graduation-cap"></i> اختبار التخصص</h2>
+        <div class="card-body">
+            <label>ما هو أكثر مجال يثير اهتمامك؟</label>
+            <select id="userInterest">
+                <option value="tech">البرمجيات والذكاء الاصطناعي</option>
+                <option value="medical">العلوم الطبية والصحية</option>
+                <option value="art">الفنون والتصميم</option>
+                <option value="business">الإدارة والمحاسبة</option>
+            </select>
+            <button class="action-btn" onclick="generateResult()">عرض النتيجة</button>
+        </div>
+        <div id="result-box" class="result-box"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
